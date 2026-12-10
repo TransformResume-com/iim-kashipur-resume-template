@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-kashipur-resume-template?ref=github)
 
-![IIM Kashipur Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a20-f03c-746a-87e2-1ef38097e94f/1796813286942.webp)
+![IIM Kashipur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a20-f03c-746a-87e2-1ef38097e94f/1796813286942.webp)
 
 [Download the sample PDF](iim-kashipur-resume-template.pdf)
 
